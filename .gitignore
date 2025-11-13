@@ -1,0 +1,24 @@
+﻿# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Notebook / checkpoint
+.ipynb_checkpoints/
+
+# Data files
+*.xls
+*.xlsx
+*.csv
+
+# Model duplicates in root (we keep savedmodels/)
+*.sav
+
+# IDE / OS
+.vscode/
+.streamlit/
+.DS_Store
+Thumbs.db
+venv/
